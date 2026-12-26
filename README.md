@@ -503,4 +503,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
