@@ -1,26 +1,25 @@
 class Solution {
-    private void swap(int[] nums, int i, int j){
-        int temp = nums[i];
-        nums[i] = nums[j];
-        nums[j] = temp;
-    }
     public void sortColors(int[] nums) {
-        int n = nums.length;
-        //1. Deutch national flag algorithm
-        int low = 0, high = n - 1, mid = 0;
-        while( mid<= high){
-        
-        if(nums[mid] == 0){
-            swap( nums, low , mid);
-            low++;
-            mid++;
+        int count0 = 0;
+        int count1 = 0;
+        int count2 = 0;
+        for(int i = 0; i < nums.length; i++) {
+            if(nums[i] == 0){
+                count0++;
+            } else if(nums[i] == 1){
+                count1++;
+            } else {
+                count2++;
+            }
         }
-        else if(nums[mid] == 1){
-            mid++;
+        for(int i = 0; i < nums.length; i++) {
+            if(i < count0){
+                nums[i] = 0;
+            } else if(i < count0 + count1) {
+                nums[i] = 1;
+            } else{
+                nums[i] = 2;
+            }
         }
-        else if(nums[mid] == 2){
-            swap(nums, mid , high);
-            high--;
-        } }
     }
 }
