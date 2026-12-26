@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3731-find-missing-elements](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3731-find-missing-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Breadth-First Search
 |  |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3536-maximum-product-of-two-digits) |
 | [3731-find-missing-elements](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Eulerian Circuit
 |  |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3731-find-missing-elements) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -345,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0067-add-binary) |
 | [1260-shift-2d-grid](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1260-shift-2d-grid) |
+| [3842-toggle-light-bulbs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
 |  |
