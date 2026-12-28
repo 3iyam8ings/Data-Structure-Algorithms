@@ -6,10 +6,8 @@ class Solution {
         while( first < s.length() && second < t.length()) {
             if(s.charAt(first) == t.charAt(second)){
                 first++;
+            }
                 second++;
-            } else {
-                second++;
-            } 
         }
        return first == s.length();
     }
