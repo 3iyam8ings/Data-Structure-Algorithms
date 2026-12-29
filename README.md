@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0283-move-zeroes) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0229-majority-element-ii) |
@@ -468,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Database
@@ -541,4 +544,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0169-majority-element) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
