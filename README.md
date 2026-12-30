@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0392-is-subsequence) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0316-remove-duplicate-letters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0486-predict-the-winner) |
 ## Tree
 |  |
@@ -492,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
+| [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
