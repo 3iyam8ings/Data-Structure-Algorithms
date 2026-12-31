@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0316-remove-duplicate-letters) |
 | [0332-reconstruct-itinerary](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0332-reconstruct-itinerary) |
 | [0392-is-subsequence](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0392-is-subsequence) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1927-sum-game](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1927-sum-game) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0316-remove-duplicate-letters) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Recursion
