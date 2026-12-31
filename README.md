@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0067-add-binary) |
 | [0224-basic-calculator](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0242-valid-anagram) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0224-basic-calculator](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0234-palindrome-linked-list) |
@@ -585,4 +587,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/3iyam8ings/Data-Structure-Algorithms/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
